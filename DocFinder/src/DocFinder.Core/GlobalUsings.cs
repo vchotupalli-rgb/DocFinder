@@ -1,0 +1,14 @@
+global using System.Net.Http.Headers;
+global using System.Net.Http.Json;
+global using System.Security.Cryptography;
+global using System.Text;
+global using System.Text.RegularExpressions;
+global using Microsoft.Extensions.Logging;
+global using DocFinder.Core.Abstractions;
+global using DocFinder.Core.Ai;
+global using DocFinder.Core.Answers;
+global using DocFinder.Core.Ingestion;
+global using DocFinder.Core.Models;
+global using DocFinder.Core.Search;
+global using DocFinder.Core.Storage;
+global using DocFinder.Core.Text;
